@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="aLeft" x1="20" y1="20" x2="72" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="aRight" x1="62" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="55%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="swoosh" x1="22" y1="106" x2="116" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="swooshGlow" x="-20%" y="-25%" width="140%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Flat-top architectural A monogram matching reference -->
+  <path d="M56 20H78L108 106H87L68 44H56L34 106H16L56 20Z" fill="url(#aRight)"/>
+  <path d="M56 20H76L67 42H54L34 106H16L56 20Z" fill="url(#aLeft)"/>
+  <!-- Sweeping tapered electric-blue/cyan ascending crescent -->
+  <path d="M22 106C39 81 66 68 114 63C74 75 49 88 34 106H22Z" fill="url(#swoosh)" filter="url(#swooshGlow)"/>
+</svg>

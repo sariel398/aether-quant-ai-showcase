@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" fill="none">
+  <defs>
+    <radialGradient id="bgHero" cx="45%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#0E2247"/>
+      <stop offset="65%" stop-color="#050B1A"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </radialGradient>
+    <linearGradient id="mL" x1="88" y1="54" x2="145" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="mR" x1="138" y1="54" x2="198" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBD5E1"/><stop offset="55%" stop-color="#94A3B8"/><stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="sw" x1="90" y1="164" x2="206" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF"/><stop offset="55%" stop-color="#0EA5E9"/><stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="wordGrad" x1="250" y1="74" x2="680" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <filter id="g" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="760" height="280" rx="20" fill="url(#bgHero)"/>
+  <!-- Faithful Monogram A (Left) -->
+  <path d="M132 54H160L198 164H171L147 82H132L104 164H82L132 54Z" fill="url(#mR)"/>
+  <path d="M132 54H157L146 80H130L104 164H82L132 54Z" fill="url(#mL)"/>
+  <path d="M90 164C111 132 146 116 206 109C156 125 124 142 105 164H90Z" fill="url(#sw)" filter="url(#g)"/>
+  <!-- Vertical Divider -->
+  <line x1="224" y1="56" x2="224" y2="164" stroke="#CBD5E1" stroke-opacity="0.28" stroke-width="1.5"/>
+  <!-- AETHER + QUANT AI (Right) -->
+  <text x="252" y="116" fill="url(#wordGrad)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="62" font-weight="700" letter-spacing="10">AETHER</text>
+  <text x="256" y="158" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="31" font-weight="500" letter-spacing="11">
+    <tspan fill="#E2E8F0">QUANT </tspan><tspan fill="#00C8FF" font-weight="600">AI</tspan>
+  </text>
+  <!-- Centered Tagline -->
+  <text x="380" y="218" text-anchor="middle" fill="#CBD5E1" fill-opacity="0.86" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="13" font-weight="500" letter-spacing="7">GLOBAL FINANCIAL INTELLIGENCE PLATFORM</text>
+</svg>
