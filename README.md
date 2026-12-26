@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="README.fr.md">Version française</a> ·
+  <a href="https://sariel398.github.io/ronan-tayou-portfolio/">Ronan Tayou Interactive Portfolio</a> ·
   <a href="https://sariel398.github.io/aether-quant-ai-showcase/">Live Showcase (GitHub Pages)</a> ·
   <a href="https://github.com/sariel398/aether-quant-ai-showcase/releases/tag/v1.5.3-showcase">Official Videos (Release v1.5.3)</a> ·
   <a href="docs/architecture.md">Architecture</a>
