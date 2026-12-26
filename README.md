@@ -5,85 +5,74 @@
 <p align="center">
   <a href="README.fr.md">Version française</a> ·
   <a href="https://sariel398.github.io/aether-quant-ai-showcase/">Live Showcase (GitHub Pages)</a> ·
-  <a href="https://github.com/sariel398/aether-quant-ai-showcase/releases/tag/v1.4.0-showcase">Demo Video (MP4 / WEBM)</a> ·
+  <a href="https://github.com/sariel398/aether-quant-ai-showcase/releases/tag/v1.5.3-showcase">Official Videos (Release v1.5.3)</a> ·
   <a href="docs/architecture.md">Architecture</a>
 </p>
 
-# Aether Quant AI — Engineering Showcase
+# Aether Quant AI — Engineering Showcase (`V1.5.3`)
 
-**Aether Quant AI** is a personal local-first quantitative finance, multi-currency portfolio accounting, and financial AI engineering platform built by **Ronan Tayou** (AI & Data Science student at ECE Paris, seeking an internship from **April 5, 2027**).
+**Aether Quant AI** is a local-first quantitative finance, multi-currency portfolio accounting, and financial AI engineering platform built by **Ronan Tayou** (AI & Data Science student at ECE Paris, seeking an internship from **April 5, 2027**).
 
-> **Scope & Transparency:** This public repository is the curated engineering showcase for Aether Quant AI. The private development repository (`sariel398/chatbot-ia-local`) remains private to protect personal SQLite/DuckDB datasets, local voice profiles, and private credentials. All screenshots and walkthroughs below were captured from an isolated demonstration environment with synthetic/non-personal accounts. Aether Quant AI is a personal engineering & research platform, not a commercial brokerage or regulated financial service.
+> **Scope & Transparency:** This public repository is the curated engineering showcase for Aether Quant AI. The private development repository (`sariel398/chatbot-ia-local`) remains private to protect personal SQLite/DuckDB datasets, local voice profiles, and credentials. All screenshots and videos below were captured from an isolated demonstration environment (`AETHER_TEST_ISOLATED=1`) with synthetic portfolios (`Global Equity`, `Technology & AI`, `European Markets`, `Multi-Asset Portfolio`, `Quantitative Strategy`, `Defensive Portfolio`) and anonymized metadata verified by OCR.
 
 ---
 
-## Video Walkthrough
+## Featured Product Preview & Official Video (`V1.5.3`)
 
 <p align="center">
-  <a href="https://github.com/sariel398/aether-quant-ai-showcase/releases/tag/v1.4.0-showcase">
-    <img src="assets/screenshots/03_dashboard_dark.png" alt="Watch Aether Quant AI Demo Video" width="880" />
+  <a href="https://github.com/sariel398/aether-quant-ai-showcase/releases/download/v1.5.3-showcase/AETHER_QUANT_AI_V1.5.3_OFFICIAL_SHOWCASE.mp4">
+    <img src="assets/screenshots/desktop/01_global_markets_1920x1080.webp" alt="Aether Quant AI V1.5.3 — Global Markets Workspace" width="920" />
   </a>
 </p>
 
-- **Official Platform Demo (MP4, 7.9 MB):** [Download / Watch `aether-quant-ai-demo.mp4`](https://github.com/sariel398/aether-quant-ai-showcase/releases/download/v1.4.0-showcase/aether-quant-ai-demo.mp4)
-- **Isolated Web Walkthrough (WEBM, 3.4 MB):** [Download / Watch `aether-quant-ai-walkthrough.webm`](https://github.com/sariel398/aether-quant-ai-showcase/releases/download/v1.4.0-showcase/aether-quant-ai-walkthrough.webm)
+- **Official Showcase Video (1080p H.264, 123s):** [Watch / Download `AETHER_QUANT_AI_V1.5.3_OFFICIAL_SHOWCASE.mp4`](https://github.com/sariel398/aether-quant-ai-showcase/releases/download/v1.5.3-showcase/AETHER_QUANT_AI_V1.5.3_OFFICIAL_SHOWCASE.mp4)
+- **Recruiter Teaser (1080p, 25s):** [`AETHER_QUANT_AI_V1.5.3_TEASER.mp4`](https://github.com/sariel398/aether-quant-ai-showcase/releases/download/v1.5.3-showcase/AETHER_QUANT_AI_V1.5.3_TEASER.mp4) · **Full Demo (236s):** [`AETHER_QUANT_AI_V1.5.3_FULL_DEMO.mp4`](https://github.com/sariel398/aether-quant-ai-showcase/releases/download/v1.5.3-showcase/AETHER_QUANT_AI_V1.5.3_FULL_DEMO.mp4) · **Engineering Deep Dive (150s):** [`AETHER_QUANT_AI_V1.5.3_ENGINEERING_DEEP_DIVE.mp4`](https://github.com/sariel398/aether-quant-ai-showcase/releases/download/v1.5.3-showcase/AETHER_QUANT_AI_V1.5.3_ENGINEERING_DEEP_DIVE.mp4) · **Mobile Demo (36s):** [`AETHER_QUANT_AI_V1.5.3_MOBILE_DEMO.mp4`](https://github.com/sariel398/aether-quant-ai-showcase/releases/download/v1.5.3-showcase/AETHER_QUANT_AI_V1.5.3_MOBILE_DEMO.mp4)
+- **Interactive Web Gallery:** [sariel398.github.io/aether-quant-ai-showcase](https://sariel398.github.io/aether-quant-ai-showcase/)
 
 ---
 
-## Verified Application Screenshots
+## Six Autonomous Workspaces
 
-| Deep Midnight Dashboard | Platinum Light Theme | Aurora Glass Theme |
+| Global Markets (Reference) | Portfolio Intelligence | Quantitative Research |
 | :---: | :---: | :---: |
-| ![Dashboard Dark](assets/screenshots/03_dashboard_dark.png) | ![Dashboard Light](assets/screenshots/04_dashboard_light.png) | ![Aurora Glass](assets/screenshots/aurora_glass.png) |
+| ![Global Markets](assets/screenshots/desktop/01_global_markets_1920x1080.webp) | ![Portfolio Intelligence](assets/screenshots/desktop/06_portfolio_intelligence_1920x1080.webp) | ![Quantitative Research](assets/screenshots/desktop/07_quantitative_research_1920x1080.webp) |
 
-| Markets Terminal & Heatmap | Esoptron Financial Copilot | Quantitative Risk Center |
+| Risk Management | Sentinel Monitoring | Esoptron Research |
 | :---: | :---: | :---: |
-| ![Markets Terminal](assets/screenshots/05_markets_terminal.png) | ![Esoptron](assets/screenshots/09_esoptron.png) | ![Risk Center](assets/screenshots/11_risk_center.png) |
+| ![Risk Management](assets/screenshots/desktop/08_risk_management_1920x1080.webp) | ![Sentinel Monitoring](assets/screenshots/desktop/09_sentinel_monitoring_1920x1080.webp) | ![Esoptron Research](assets/screenshots/desktop/10_esoptron_research_1920x1080.webp) |
 
-| Quant Lab | Sentinel Monitoring | Mobile Responsive (390×844) |
+| Markets Terminal | Instrument Intelligence (`AAPL`) | Mobile Responsive (`390×844`) |
 | :---: | :---: | :---: |
-| ![Quant Lab](assets/screenshots/10_quant_lab.png) | ![Sentinel](assets/screenshots/12_sentinel.png) | ![Mobile](assets/screenshots/mobile_390.png) |
+| ![Markets Terminal](assets/screenshots/desktop/11_markets_terminal_1920x1080.webp) | ![Apple Instrument](assets/screenshots/desktop/12_instrument_apple_AAPL_1920x1080.webp) | ![Mobile Dashboard](assets/screenshots/mobile/44_mobile_dashboard_390x844.webp) |
 
 ---
 
-## Core Capabilities
+## Architecture & Engineering Highlights
 
-1. **Financial Truth Engine (`Decimal` + Unified FX):** Exact `Decimal` position & historical NAV accounting (`TWR`, `XIRR`, `CAGR`, drawdown, Sharpe), `GBX/GBp -> GBP (× 0.01)` sub-unit scaling, and point-in-time ECB/FX conversion backed by DuckDB (`market_fx_reference_rates` & `market_daily_bars`).
-2. **Global Market Intelligence (`1,811` Instruments):** Global Market Pulse (real exchange open/close hours for NYSE/NASDAQ, EURONEXT, LSE, XETRA, TSE, KRX), interactive market heatmap, 3-view multi-asset screener (`Table | Gallery | Heatmap`), and universal `<InstrumentIdentity />` (commercial names, preserved leading zeros such as `005930.KS`, cached logos & alphabetic monogram fallback).
-3. **Portfolio Intelligence & Scenario Studio:** Deterministic P&L attribution by position, sector, country, and currency, plus read-only hypothetical shock testing (equity, FX, sector, rate bps, cash flows).
-4. **Esoptron Local AI Copilot:** Tool-grounded financial assistant running locally via Apple Silicon MLX & Ollama, supporting structured multi-order basket proposals with explicit human confirmation.
-5. **Sentinel & Financial Calendar:** Deterministic threshold/concentration/volatility alerts with provenance and a verified event calendar.
-6. **Multi-Platform Ecosystem:** Next.js 16 / TypeScript web console (`9` languages including Arabic RTL) + Swift 6 / SwiftUI native package (`AetherCore`, `AetherDesignSystem`, `AetherMacApp`, `AetherMobile`).
-
----
-
-## Architecture & Documentation
-
-- [System Architecture & Mermaid Diagrams](docs/architecture.md)
-- [Quantitative Methodology](docs/quantitative-methodology.md)
-- [AI Architecture (Esoptron & Local Inference)](docs/ai-architecture.md)
-- [Data Engineering (DuckDB & SQLite)](docs/data-engineering.md)
-- [Engineering Quality & Verification](docs/engineering-quality.md)
-- [Security Overview](docs/security-overview.md)
-- [Known Limitations](docs/limitations.md)
-- [Changelog](CHANGELOG.md) · [Third-Party Notices](THIRD_PARTY_NOTICES.md)
+1. **Technical Architecture:** Python 3.12 + FastAPI backend (`133` OpenAPI paths, `155` HTTP operations) behind a strict Next.js 16 / TypeScript proxy (`apps/frontend/app/api/v1/[...path]/route.ts`) enforcing host & origin allowlists, runtime contract normalization (`normalizeApi.ts`), and `WidgetErrorBoundary` isolation.
+2. **Financial Data Pipeline & Free Institutional APIs:** DuckDB analytical store (`725,605` `market_daily_bars` + `3,895` `market_crypto_daily_bars` across `1,811` cataloged instruments) integrated with **Eurostat**, **ECB SDMX** (explicit non-intraday reference FX & policy rates), **FRED / ALFRED** (point-in-time vintage support), **World Bank**, **SEC EDGAR**, **OpenFIGI**, and zero-budget guarded **Brave Search**.
+3. **Multicurrency `Decimal` Accounting:** Exact integer-cent FIFO ledger in SQLite with `GBX/GBp -> GBP (× 0.01)` scaling, JPY/KRW handling, NAV/TWR/XIRR/CAGR/drawdown metrics, and missing-data preservation (never coercing missing values to zero).
+4. **Local Apple Silicon AI (Esoptron):** Tool-grounded assistant running via MLX & Ollama with deterministic quantitative tools, provenance citations, human-in-the-loop basket order proposals, and `21` local voice profiles.
+5. **Apple Native Ecosystem:** Swift 6 / SwiftUI multi-target package (`AetherCore`, `AetherDesignSystem`, `AetherMacApp`, `AetherMobile`) validated with `AetherCoreTests` (`6/6` passing).
+6. **Security & Privacy:** Private development repository (`chatbot-ia-local`), `Secret & Forbidden File Guard`, metadata-stripped WebP/MP4 exports, and `0`-violation OCR privacy audit.
 
 ---
 
-## Verified Engineering Metrics (Private Dev Baseline: Commit `41f6c0f`)
+## Verified Engineering Metrics (`2026-12-26`)
 
-| Check / Layer | Verified Result | Notes |
-| :--- | :--- | :--- |
-| **Backend (`pytest`)** | `1,017` passed, `3` hardware-only deselected | `ruff check .` (0 errors), `mypy src` (`208` files, 0 errors), `pip check` (clean) |
-| **Frontend (`Next.js 16`)** | `40` unit tests passed, `tsc` & `eslint` (0 errors) | Production `next build --webpack` verified; `129` OpenAPI paths synced |
-| **Apple Native (`Swift 6`)** | `6` tests passed (`AetherCoreTests`) | Local `swift test` verified on macOS ARM64 |
-| **Playwright E2E** | `2` specs passed (`p0_auth_flow` + `visual_design_bible`) | Executed on isolated ports `8011`/`3010` with disposable SQLite |
-| **GitHub Actions CI (`51343121972`)** | Backend ✅ · Frontend ✅ · Secret Guard ✅ | `Apple Native Package (Swift)` was cancelled on the GitHub macOS runner queue |
+| Layer / Check | Verified Result | Notes |
+| --- | --- | --- |
+| **Codebase Size** | `124,059` LOC across `559` files | `211` Python modules, `59` TSX, `53` TS, `11` Swift |
+| **Backend (`pytest`)** | `1,035` passed (`-m "not hardware"`) | `ruff` (0 errors), `mypy` (`215` files, 0 errors), `pip check` OK |
+| **Frontend (`Next.js 16`)** | `44` unit tests passed | `tsc --noEmit` (0 errors), `eslint` (0 errors), `next build` OK |
+| **Apple Native (`Swift 6`)** | `6` tests passed (`AetherCoreTests`) | Local `swift test` + GitHub `macos-15` CI verified |
+| **30-Min Isolated Endurance** | `1,800.95s` · `1,655` cycles · `14,734` req | `0` failures · `9/9` JS chunks HTTP 200 · API RSS `357 → 411 MB` |
+| **GitHub Actions CI (`51957865194`)** | `4/4` jobs `success` | Backend · Frontend · Swift · Secret Guard |
 
 ---
 
-## Contact
+## Documentation, Limitations & Contact
 
-- **Author:** Ronan Tayou — AI & Data Science Student at ECE Paris (Seeking an internship from April 5, 2027)
-- **GitHub:** [@sariel398](https://github.com/sariel398)
-- **LinkedIn:** [Ronan Tayou](https://www.linkedin.com/in/ronan-tayou-3a7915335/)
+- [System Architecture](docs/architecture.md) · [Quantitative Methodology](docs/quantitative-methodology.md) · [AI Architecture](docs/ai-architecture.md) · [Data Engineering](docs/data-engineering.md) · [Security Overview](docs/security-overview.md) · [Known Limitations](docs/limitations.md) · [Changelog](CHANGELOG.md)
+- **Current Limitations:** Local-first single-node architecture; live intraday quotes depend on market-hours provider sessions; free institutional macro feeds are low-frequency/reference-only (`is_realtime: false`); native macOS/iOS/iPadOS UI targets remain secondary to the web console.
+- **Author:** Ronan Tayou — AI & Data Science Student at ECE Paris (Seeking an internship from April 5, 2027) · [GitHub](https://github.com/sariel398) · [LinkedIn](https://www.linkedin.com/in/ronan-tayou-3a7915335/)
